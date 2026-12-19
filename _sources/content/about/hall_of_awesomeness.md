@@ -20,6 +20,11 @@ The stakes are high! The winner walks away with a trophy, and gets their name em
 **Trophy**
 
 ---
+:img-bottom: img/winners_mithran.jpeg
+
+**2026 Dec: Mithran Moses**
+
+---
 :img-bottom: img/winners_alext.jpeg
 
 **2026 May: Alex Tauber**
