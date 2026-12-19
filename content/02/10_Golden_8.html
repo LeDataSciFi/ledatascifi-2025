@@ -957,8 +957,8 @@ const thebe_selector_output = ".output, .cell_output"
 <p>There are a few popular auto-formatters (black, yapf, and autopep8). In my <a class="reference external" href="../01/05_jupyterlab.html#my-jupyter-lab-set-up">JupyterLab set up</a>, I explain how I set up Black, the “uncompromising Python code formatter” which is very opinionated (“any color you’d like, as long as it is black”).</p>
 <p>Look at what Black does to this code:</p>
 <div class="tabbed-set docutils">
-<input checked="checked" id="edada84f-a6ae-4641-94dd-19634876b331" name="6d6bb7bf-3ca7-4260-9bc0-ac88bb86f689" type="radio">
-</input><label class="tabbed-label" for="edada84f-a6ae-4641-94dd-19634876b331">
+<input checked="checked" id="ffd3eeb9-a77e-47d9-8634-f287f2ade876" name="ecbdb4d6-aa60-47ec-9c98-bc83361f01e3" type="radio">
+</input><label class="tabbed-label" for="ffd3eeb9-a77e-47d9-8634-f287f2ade876">
 Ugly Code I wrote</label><div class="tabbed-content docutils">
 <p>This function is too long to even read:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">very_important_function</span><span class="p">(</span><span class="n">template</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="o">*</span><span class="n">variables</span><span class="p">,</span> <span class="n">file</span><span class="p">:</span> <span class="n">os</span><span class="o">.</span><span class="n">PathLike</span><span class="p">,</span> <span class="n">engine</span><span class="p">:</span> <span class="nb">str</span><span class="p">,</span> <span class="n">header</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">True</span><span class="p">,</span> <span class="n">debug</span><span class="p">:</span> <span class="nb">bool</span> <span class="o">=</span> <span class="kc">False</span><span class="p">):</span>
@@ -968,8 +968,8 @@ Ugly Code I wrote</label><div class="tabbed-content docutils">
 </pre></div>
 </div>
 </div>
-<input id="cfad912b-ecc6-48a6-9b9c-95422a3ba39c" name="6d6bb7bf-3ca7-4260-9bc0-ac88bb86f689" type="radio">
-</input><label class="tabbed-label" for="cfad912b-ecc6-48a6-9b9c-95422a3ba39c">
+<input id="2128022b-5acd-456c-be38-aa639254b323" name="ecbdb4d6-aa60-47ec-9c98-bc83361f01e3" type="radio">
+</input><label class="tabbed-label" for="2128022b-5acd-456c-be38-aa639254b323">
 Black fixed it</label><div class="tabbed-content docutils">
 <p>I hit CTRL+SHIFT+F and this was the result:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">very_important_function</span><span class="p">(</span>
@@ -1009,8 +1009,8 @@ Black fixed it</label><div class="tabbed-content docutils">
 <p>A magic number is a literal number or parameter value embedded in your code. Having numbers that act as in-line inputs and parameters can easily lead to errors and make modifying code very tough.</p>
 <p>Here is an example that tries to download and stock price data.</p>
 <div class="tabbed-set docutils">
-<input checked="checked" id="b71121cb-077b-4d2d-b97d-2ecb6bc94ab1" name="f9523987-63c2-4847-9dd2-a3e4d7a9d0c2" type="radio">
-</input><label class="tabbed-label" for="b71121cb-077b-4d2d-b97d-2ecb6bc94ab1">
+<input checked="checked" id="ff12fe7b-2ea5-4c53-9fa0-364600c8663d" name="09abb646-de99-4907-9aea-7da4d962540e" type="radio">
+</input><label class="tabbed-label" for="ff12fe7b-2ea5-4c53-9fa0-364600c8663d">
 Bad</label><div class="tabbed-content docutils">
 <p>If I want to change the stocks included, I’ll need to change the list of stocks twice.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas_datareader</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pdr</span>  
@@ -1031,8 +1031,8 @@ Bad</label><div class="tabbed-content docutils">
 </pre></div>
 </div>
 </div>
-<input id="bd9d9af0-370e-4e9a-ba12-943af53543da" name="f9523987-63c2-4847-9dd2-a3e4d7a9d0c2" type="radio">
-</input><label class="tabbed-label" for="bd9d9af0-370e-4e9a-ba12-943af53543da">
+<input id="18da233c-242c-46eb-8794-462ef643c14b" name="09abb646-de99-4907-9aea-7da4d962540e" type="radio">
+</input><label class="tabbed-label" for="18da233c-242c-46eb-8794-462ef643c14b">
 Good</label><div class="tabbed-content docutils">
 <p>Now I only need to change the variable <code class="docutils literal notranslate"><span class="pre">stocks</span></code> to alter the entire code.</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">pandas_datareader</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pdr</span>  
