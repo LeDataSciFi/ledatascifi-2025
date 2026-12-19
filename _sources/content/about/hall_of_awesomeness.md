@@ -20,7 +20,7 @@ The stakes are high! The winner walks away with a trophy, and gets their name em
 **Trophy**
 
 ---
-:img-bottom: img/winners_mithran.jpeg
+:img-bottom: img/winners_mithran.jpg
 
 **2026 Dec: Mithran Moses**
 
